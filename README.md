@@ -1,6 +1,6 @@
 # Mustapha Annouaoui
 
-Software developer in Casablanca, Morocco. I build backend services and Flutter mobile apps at **Ora Technologies**.
+Software developer in Morocco. I build backend services and Flutter mobile apps at **Ora Technologies**.
 
 - **Backend:** NestJS, TypeScript, PostgreSQL, Kafka, REST APIs, and Socket.IO.
 - **Mobile:** Flutter and Dart for iOS and Android.
